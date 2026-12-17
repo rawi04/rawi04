@@ -6,7 +6,7 @@
 
 ### ♥ Player 1: Rawan
 
-Software engineering student at Fontys University of Applied Sciences (Venlo). I build mobile and web apps end to end, from the idea and the design to the backend and the release, and I care about software that is honest with its users and pleasant to use.
+Software engineering - Business informatics student at Fontys University of Applied Sciences (Venlo). I build mobile and web apps end to end, from the idea and the design to the backend and the release, and I care about software that is honest with its users and pleasant to use.
 
 ### ▶ Now playing
 
