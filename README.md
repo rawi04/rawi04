@@ -60,7 +60,7 @@ A portal for employee bonuses and customers' contracted service hours, built on 
 
 ### ✦ Inventory
 
-| | |
+| Slot | Items |
 | --- | --- |
 | 💗 **Languages** | TypeScript, Swift, Python, JavaScript, SQL |
 | 📱 **Mobile** | React Native, Expo, SwiftUI, AlarmKit, MapKit |
