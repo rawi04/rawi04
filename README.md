@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="A pink pixel-art handheld console. On its screen a girl with long dark hair, glasses and a pink bow types on a laptop while hearts float up. Next to it a retro window says: Hi! I'm Rawan, business informatics IT student at Fontys Venlo.">
+  <img src="assets/header.svg" width="100%" alt="A pink pixel-art handheld console. On its screen a girl with long dark hair, glasses and a pink bow types on a laptop while hearts float up. Next to it a retro window says: Hi! I'm Rawan, business informatics (IT) student at Fontys Venlo.">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ### ♥ Player 1: Rawan
 
-Software engineering - Business informatics student at Fontys University of Applied Sciences (Venlo). I build mobile and web apps end to end, from the idea and the design to the backend and the release, and I care about software that is honest with its users and pleasant to use.
+Business informatics (IT) student at Fontys University of Applied Sciences (Venlo). I build mobile and web apps end to end, from the idea and the design to the backend and the release, and I care about software that is honest with its users and pleasant to use.
 
 ### ▶ Now playing
 
