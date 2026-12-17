@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="A pink pixel-art handheld console. On its screen a girl with long dark hair, glasses and a pink bow types on a laptop while hearts float up. Next to it a retro window says: Hi! I'm Rawan, business informatics (IT) student at Fontys Venlo.">
+  <img src="assets/header.svg?v=2" width="100%" alt="A pink pixel-art handheld console. On its screen a girl with long dark hair, glasses and a pink bow types on a laptop while hearts float up. Next to it a retro window says: Hi! I'm Rawan, business informatics (IT) student at Fontys Venlo.">
 </p>
 
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
